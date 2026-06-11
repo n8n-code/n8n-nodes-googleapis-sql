@@ -1,0 +1,10 @@
+export { backupRunsDescription } from './backup-runs';
+export { connectDescription } from './connect';
+export { databasesDescription } from './databases';
+export { flagsDescription } from './flags';
+export { instancesDescription } from './instances';
+export { operationsDescription } from './operations';
+export { projectsDescription } from './projects';
+export { sslCertsDescription } from './ssl-certs';
+export { tiersDescription } from './tiers';
+export { usersDescription } from './users';
